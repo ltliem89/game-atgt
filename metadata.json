@@ -1,0 +1,8 @@
+{
+  "name": "Remix  Tusk act 2 v2",
+  "description": "Trò chơi mô phỏng 3D và trắc nghiệm tương tác dạy học sinh kỹ năng đi bộ qua đường đúng vạch, tránh điểm mù xe tải và dừng chờ ở cổng công trình an toàn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

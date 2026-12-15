@@ -1,0 +1,250 @@
+================================================================
+GLB TO TXT CONVERSION OUTPUT
+================================================================
+File goc         : Meshy_AI_vietnam_school_street_diorama_20261213_image-to-3d-texture.glb
+Dung luong GLB   : 169,022,880 bytes
+Phien ban glTF   : 2.0 (Asset 2.0)
+Generator        : pygltflib@v1.16.5
+Dinh dang xuat   : glTF 2.0 JSON Structure
+Meshes / Nodes   : 1 meshes / 1 nodes
+Vertices / Faces : 2,432,613 vertices / 4,278,042 triangles
+JSON / BIN Chunk : 2,240 bytes / 169,020,612 bytes
+================================================================
+
+{
+  "accessors": [
+    {
+      "bufferView": 1,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 2432613,
+      "type": "VEC3",
+      "max": [
+        0.9492939710617065,
+        0.20774200558662415,
+        0.8997809886932373
+      ],
+      "min": [
+        -0.9518370032310486,
+        -0.210439994931221,
+        -0.9009130001068115
+      ]
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 2432613,
+      "type": "VEC2",
+      "max": [
+        0.9997559785842896,
+        0.9997559785842896
+      ],
+      "min": [
+        0.00024399999529123306,
+        0.0021970272064208984
+      ]
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 2432613,
+      "type": "VEC3",
+      "max": [
+        1,
+        1,
+        1
+      ],
+      "min": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 0,
+      "componentType": 5125,
+      "normalized": false,
+      "count": 12834126,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "generator": "pygltflib@v1.16.5",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 51336504,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 51336504,
+      "byteLength": 29191356,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 80527860,
+      "byteLength": 19460904,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 99988764,
+      "byteLength": 29191356,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 129180120,
+      "byteLength": 17414849
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 146594984,
+      "byteLength": 1890654
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 148485652,
+      "byteLength": 20534946
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 169020612
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/jpeg",
+      "bufferView": 4
+    },
+    {
+      "mimeType": "image/png",
+      "bufferView": 5
+    },
+    {
+      "mimeType": "image/png",
+      "bufferView": 6
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0,
+          "texCoord": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1,
+          "texCoord": 0
+        }
+      },
+      "normalTexture": {
+        "index": 2,
+        "texCoord": 0
+      },
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 2,
+            "TEXCOORD_0": 1
+          },
+          "indices": 3,
+          "mode": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    },
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    },
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 1,
+      "source": 1
+    },
+    {
+      "sampler": 2,
+      "source": 2
+    }
+  ]
+}
